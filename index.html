@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Olivas Flores & Abogados - Asesoría legal especializada en derecho corporativo, familiar y penal. Soluciones legales efectivas para su empresa y familia." />
+  <meta name="theme-color" content="#0b1e3d" />
+  <title>Olivas Flores & Abogados | Estudio Jurídico</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Barra de progreso de lectura -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <img src="assets/logo.svg" alt="Olivas Flores & Abogados" />
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/51932630885?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20una%20consulta%20legal." class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Enviar mensaje por WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16 2.5C8.55 2.5 2.5 8.55 2.5 16c0 2.38.62 4.7 1.8 6.74L2.6 29.4l6.8-1.78a13.4 13.4 0 0 0 6.6 1.68c7.45 0 13.5-6.05 13.5-13.5S23.45 2.5 16 2.5zm0 24.6c-2.2 0-4.35-.6-6.23-1.72l-.45-.27-4.03 1.06 1.08-3.93-.29-.46A11.1 11.1 0 0 1 4.9 16c0-6.12 4.98-11.1 11.1-11.1S27.1 9.88 27.1 16 22.12 27.1 16 27.1zm6.1-8.32c-.33-.17-1.97-.97-2.28-1.08-.3-.12-.52-.17-.74.16-.22.34-.85 1.08-1.05 1.3-.19.22-.38.25-.71.08-.33-.17-1.4-.51-2.66-1.64-.98-.88-1.64-1.96-1.83-2.29-.19-.34-.02-.52.14-.69.15-.15.33-.38.5-.58.16-.19.22-.33.33-.55.11-.22.05-.42-.03-.58-.08-.17-.74-1.79-1.02-2.45-.27-.64-.54-.55-.74-.56l-.63-.01c-.22 0-.57.08-.87.4-.3.34-1.14 1.12-1.14 2.73s1.17 3.16 1.33 3.38c.17.22 2.3 3.51 5.57 4.92.78.34 1.38.54 1.86.69.78.25 1.5.21 2.06.13.63-.09 1.97-.8 2.25-1.58.28-.78.28-1.44.19-1.58-.08-.17-.3-.27-.63-.44z"/>
+    </svg>
+  </a>
+
+  <!-- Botón volver arriba -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</button>
+
+  <header class="header" id="header">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Olivas Flores & Abogados" />
+      <div class="logo-text">
+
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul id="navMenu">
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#areas">Áreas de Práctica</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contacto" class="btn-gold nav-cta">Consulta Gratis</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">Estudio Jurídico · Desde 1998</p>
+        <h2 class="reveal">Expertos en Derecho, <span>Comprometidos</span> con Usted</h2>
+        <p class="hero-sub reveal">Soluciones legales efectivas para su empresa y familia.</p>
+        <div class="hero-actions reveal">
+          <a href="#contacto" class="btn-gold">Solicitar Consulta</a>
+          <a href="#nosotros" class="btn-outline">Conócenos</a>
+        </div>
+        <div class="hero-badges reveal">
+          <div><strong>+25</strong><span>años de experiencia</span></div>
+          <div><strong>+1200</strong><span>casos resueltos</span></div>
+          <div><strong>98%</strong><span>clientes satisfechos</span></div>
+        </div>
+      </div>
+      <div class="hero-media reveal-right">
+        <div class="hero-slider" id="heroSlider">
+          <img src="assets/hero.jpg" alt="Equipo de abogados de Olivas Flores & Abogados" class="hero-slide active zoom" />
+          <img src="assets/equipo.jpg" alt="Reunión del estudio Olivas Flores & Abogados" class="hero-slide" />
+        </div>
+      </div>
+      <a href="#nosotros" class="scroll-down" aria-label="Bajar a la siguiente sección"><span></span></a>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" id="stats">
+      <div class="stat reveal">
+        <strong class="counter" data-target="25">0</strong><span class="stat-suffix">+</span>
+        <p>Años de experiencia</p>
+      </div>
+      <div class="stat reveal">
+        <strong class="counter" data-target="1200">0</strong><span class="stat-suffix">+</span>
+        <p>Casos resueltos</p>
+      </div>
+      <div class="stat reveal">
+        <strong class="counter" data-target="98">0</strong><span class="stat-suffix">%</span>
+        <p>Clientes satisfechos</p>
+      </div>
+      <div class="stat reveal">
+        <strong class="counter" data-target="15">0</strong>
+        <p>Abogados especializados</p>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="about">
+      <div class="about-grid">
+        <div class="about-media reveal-left">
+          <img src="assets/equipo.svg" alt="Equipo de abogados de Olivas Flores & Abogados" />
+          <div class="about-badge">
+            <strong>25</strong>
+            <span>Años<br/>de experiencia</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">Sobre Nosotros</p>
+          <h3>Su Confianza, Nuestra Experiencia</h3>
+          <p>Somos un equipo de abogados especializados dedicados a brindar asesoría legal de alta calidad, con un enfoque cercano y resultados medibles para cada cliente.</p>
+          <ul class="about-list">
+            <li><span>✓</span> Atención personalizada en cada caso</li>
+            <li><span>✓</span> Equipo multidisciplinario certificado</li>
+            <li><span>✓</span> Comunicación transparente y constante</li>
+            <li><span>✓</span> Honorarios claros y flexibles</li>
+          </ul>
+          <a href="#contacto" class="btn-gold">Agendar una reunión</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÁREAS DE PRÁCTICA -->
+    <section id="areas" class="practice">
+      <p class="section-eyebrow">Qué hacemos</p>
+      <h3>Áreas de Práctica</h3>
+      <p class="section-sub">Servicios legales integrales para personas y empresas.</p>
+      <div class="cards">
+        <article class="card reveal" data-icon="🏢">
+          <div class="card-img">
+            <img src="assets/corporativo.svg" alt="Derecho Corporativo" />
+          </div>
+          <div class="card-body">
+            <h4>Derecho Corporativo</h4>
+            <p>Asesoría legal para empresas y sociedades: constitución, contratos y fusiones.</p>
+            <a href="#contacto" class="card-link">Más información →</a>
+          </div>
+        </article>
+        <article class="card reveal" data-icon="👨‍👩‍👧">
+          <div class="card-img">
+            <img src="assets/familiar.svg" alt="Derecho Familiar" />
+          </div>
+          <div class="card-body">
+            <h4>Derecho Familiar</h4>
+            <p>Protección y resolución de conflictos familiares con acompañamiento cercano.</p>
+            <a href="#contacto" class="card-link">Más información →</a>
+          </div>
+        </article>
+        <article class="card reveal" data-icon="⚖️">
+          <div class="card-img">
+            <img src="assets/penal.svg" alt="Derecho Penal" />
+          </div>
+          <div class="card-body">
+            <h4>Derecho Penal</h4>
+            <p>Defensa y representación estratégica en procesos penales desde el inicio.</p>
+            <a href="#contacto" class="card-link">Más información →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios" class="testimonios">
+      <p class="section-eyebrow">Testimonios</p>
+      <h3>Lo que dicen nuestros clientes</h3>
+      <div class="slider" id="slider">
+        <div class="slider-track">
+          <figure class="slide">
+            <div class="quote-mark">“</div>
+            <blockquote>Excelente servicio, resolvieron mi caso con gran profesionalismo y dedicación.</blockquote>
+            <figcaption><strong>Laura Gómez</strong><span>Empresaria</span></figcaption>
+          </figure>
+          <figure class="slide">
+            <div class="quote-mark">“</div>
+            <blockquote>Su equipo me acompañó en un proceso complejo y logramos el mejor resultado posible.</blockquote>
+            <figcaption><strong>Carlos Mendoza</strong><span>Cliente corporativo</span></figcaption>
+          </figure>
+          <figure class="slide">
+            <div class="quote-mark">“</div>
+            <blockquote>Comunicación constante y total transparencia. Recomiendo su estudio sin dudarlo.</blockquote>
+            <figcaption><strong>Ana Torres</strong><span>Cliente particular</span></figcaption>
+          </figure>
+        </div>
+        <div class="slider-nav">
+          <button class="slider-dot active" data-index="0" aria-label="Testimonio 1"></button>
+          <button class="slider-dot" data-index="1" aria-label="Testimonio 2"></button>
+          <button class="slider-dot" data-index="2" aria-label="Testimonio 3"></button>
+        </div>
+        <button class="slider-arrow prev" aria-label="Anterior">‹</button>
+        <button class="slider-arrow next" aria-label="Siguiente">›</button>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="blog">
+      <p class="section-eyebrow">Blog</p>
+      <h3>Noticias y Artículos</h3>
+      <p class="section-sub">Análisis legales y novedades del ámbito jurídico.</p>
+      <div class="cards blog-cards">
+        <article class="card reveal">
+          <div class="card-img">
+            <div class="blog-tag">Corporativo</div>
+            <div class="blog-placeholder">📄</div>
+          </div>
+          <div class="card-body">
+            <p class="blog-date">12 Jul 2026 · 5 min</p>
+            <h4>5 claves para constituir una empresa en Perú</h4>
+            <p>Guía práctica para formalizar su negocio sin complicaciones.</p>
+            <a href="#" class="card-link">Leer más →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img">
+            <div class="blog-tag">Laboral</div>
+            <div class="blog-placeholder">📌</div>
+          </div>
+          <div class="card-body">
+            <p class="blog-date">28 Jun 2026 · 7 min</p>
+            <h4>Despidos legales: lo que todo empleador debe saber</h4>
+            <p>Procedimiento correcto para evitar contingencias laborales.</p>
+            <a href="#" class="card-link">Leer más →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-img">
+            <div class="blog-tag">Familiar</div>
+            <div class="blog-placeholder">🏠</div>
+          </div>
+          <div class="card-body">
+            <p class="blog-date">15 Jun 2026 · 4 min</p>
+            <h4>Divorcio por mutuo acuerdo: pasos y requisitos</h4>
+            <p>Todo lo que necesita para tramitarlo de forma rápida y pacífica.</p>
+            <a href="#" class="card-link">Leer más →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+      <p class="section-eyebrow">Preguntas frecuentes</p>
+      <h3>Resolvemos sus dudas</h3>
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>¿Cómo es el proceso de una primera consulta?<span class="faq-icon">+</span></summary>
+          <p>Agenda una cita, revisamos su caso y le entregamos un análisis preliminar con opciones y honorarios claros.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>¿Manejan casos fuera de la ciudad?<span class="faq-icon">+</span></summary>
+          <p>Sí, brindamos asesoría virtual y contamos con aliados estratégicos en otras regiones del país.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>¿Cómo se calculan los honorarios?<span class="faq-icon">+</span></summary>
+          <p>Cada caso se evalúa según su complejidad. Ofrecemos honorarios fijos, por hora o contingentes, siempre por escrito.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>¿Qué información debo llevar a la reunión?<span class="faq-icon">+</span></summary>
+          <p>Idealmente documentos relacionados al caso: contratos, notificaciones y cualquier comunicación relevante.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+      <div class="contacto-grid">
+        <div class="contacto-info">
+          <p class="section-eyebrow">Contáctenos</p>
+          <h3>¿Necesita asesoría legal?</h3>
+          <p>Estamos aquí para ayudarle. Escríbanos y le responderemos en menos de 24 horas.</p>
+          <div class="info">
+            <p><span class="info-icon">📍</span> Av. Prol. Javier Prado Este 8680, Ate, Perú</p>
+            <p><span class="info-icon">📞</span> <a href="tel:+51932630885">+51 932 630 885</a></p>
+            <p><span class="info-icon">✉️</span> info@olivasabogados.com</p>
+            <p><span class="info-icon">🕘</span> Lun - Vie · 9:00 am - 6:00 pm</p>
+          </div>
+        </div>
+        <form class="contacto-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <input type="text" id="nombre" placeholder=" " required />
+              <label for="nombre">Nombre</label>
+              <small class="form-error"></small>
+            </div>
+            <div class="form-field">
+              <input type="email" id="email" placeholder=" " required />
+              <label for="email">Email</label>
+              <small class="form-error"></small>
+            </div>
+          </div>
+          <div class="form-field">
+            <input type="tel" id="telefono" placeholder=" " required />
+            <label for="telefono">Teléfono</label>
+            <small class="form-error"></small>
+          </div>
+          <div class="form-field">
+            <textarea id="mensaje" placeholder=" " required></textarea>
+            <label for="mensaje">Mensaje</label>
+            <small class="form-error"></small>
+          </div>
+          <button type="submit" class="btn-gold btn-submit">
+            <span class="btn-label">Enviar Mensaje</span>
+            <span class="btn-spinner"></span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <span>✓</span> ¡Gracias! Su mensaje ha sido enviado con éxito.
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Olivas Flores & Abogados" />
+        <p>Estudio jurídico especializado en brindar soluciones legales efectivas y cercanas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#areas">Áreas de Práctica</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Áreas</h4>
+        <ul>
+          <li><a href="#areas">Derecho Corporativo</a></li>
+          <li><a href="#areas">Derecho Familiar</a></li>
+          <li><a href="#areas">Derecho Penal</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>Av. Prol. Javier Prado Este 8680, Ate, Perú</li>
+          <li><a href="tel:+51932630885">+51 932 630 885</a></li>
+          <li><a href="mailto:info@olivasabogados.com">info@olivasabogados.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Olivas Flores & Abogados | Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <!-- EmailJS: envía los mensajes del formulario al buzón de correo -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
